@@ -1,0 +1,6 @@
+SELECT ?item ?itemLabel ?coord ?area ?inception WHERE {
+  ?item wdt:P31 wd:Q46169; wdt:P17 wd:Q668; wdt:P625 ?coord.
+  OPTIONAL { ?item p:P2046 ?a. ?a psn:P2046/wikibase:quantityAmount ?area. }
+  OPTIONAL { ?item wdt:P571 ?inception. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

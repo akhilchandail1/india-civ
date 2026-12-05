@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw downloads (third-party, fetched by scripts/fetch.sh) and pipeline caches
+data/raw/*
+!data/raw/MANIFEST.tsv
+data/cache/
+
+# Local tooling state
+.claude/
+.claude-flow/
+.swarm/
+.env
+.env.*

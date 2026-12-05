@@ -1,0 +1,7 @@
+SELECT ?item ?itemLabel ?coord ?inception ?students WHERE {
+  VALUES ?type { wd:Q3918 wd:Q902104 wd:Q1371037 wd:Q875538 wd:Q23002054 wd:Q15936437 }
+  ?item wdt:P31 ?type; wdt:P17 wd:Q668; wdt:P625 ?coord.
+  OPTIONAL { ?item wdt:P571 ?inception. }
+  OPTIONAL { ?item wdt:P2196 ?students. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

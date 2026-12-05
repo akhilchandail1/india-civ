@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bharat Civ — India as a strategy game</title>
+<meta name="description" content="India's districts, cities, economy and terrain from public data, drawn as a Civilization-style hex map.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1l6 3.5v7L8 15l-6-3.5v-7z' fill='%23e3a23b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/panels.css">
+</head>
+<body>
+<canvas id="map"></canvas>
+
+<header id="topbar">
+  <div class="brand"><span class="emblem">✦</span><span class="nation">INDIA</span></div>
+  <div id="yields" class="yields"></div>
+  <div class="spacer"></div>
+  <label class="search"><span class="mag">⌕</span><input id="search" type="search" placeholder="Search cities, states, districts" autocomplete="off"><kbd>/</kbd></label>
+  <button id="btn-advisors" class="tb-btn" title="Advisors">🏛</button>
+  <button id="btn-share" class="tb-btn" title="Share">⤴ Share</button>
+  <button id="btn-help" class="tb-btn" title="Controls">?</button>
+  <button id="btn-almanac" class="tb-btn" title="Almanac">📖 Almanac</button>
+</header>
+<div id="search-results" class="search-results hidden"></div>
+
+<div id="tooltip" class="tooltip hidden"></div>
+<div id="legend" class="legend hidden"></div>
+
+<aside id="left-panel" class="panel left hidden"></aside>
+<aside id="right-panel" class="panel right hidden"></aside>
+
+<div id="minimap-wrap"><canvas id="minimap"></canvas></div>
+
+<nav id="bottombar">
+  <button data-toggle="resources" class="bb on">◆ Resources</button>
+  <button data-toggle="layers" class="bb on">▦ Map <span class="badge" id="layer-count">5</span></button>
+  <button data-lens="terrain" class="bb lens on">⛰ Terrain</button>
+  <button data-lens="density" class="bb lens">👥 Population</button>
+  <button data-lens="gdp_pc" class="bb lens">₹ Income</button>
+  <button data-lens="graduates" class="bb lens">🎓 Degrees</button>
+  <button id="btn-lenses" class="bb">≡ Lenses ▾</button>
+</nav>
+<div id="layers-menu" class="menu hidden"></div>
+<div id="lens-menu" class="menu lens-menu hidden"></div>
+
+<div id="modal" class="modal hidden"></div>
+<div id="toast" class="toast hidden"></div>
+<div id="loading">Loading India…</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

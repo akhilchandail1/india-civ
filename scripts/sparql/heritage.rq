@@ -1,0 +1,7 @@
+SELECT ?item ?itemLabel ?whs ?year ?coord ?cat WHERE {
+  ?item wdt:P1435 wd:Q9259; wdt:P17 wd:Q668; wdt:P625 ?coord.
+  OPTIONAL { ?item wdt:P757 ?whs. }
+  OPTIONAL { ?item p:P1435 ?st. ?st ps:P1435 wd:Q9259. ?st pq:P580 ?d. BIND(YEAR(?d) AS ?year) }
+  OPTIONAL { ?item wdt:P31 ?cat. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
