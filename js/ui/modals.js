@@ -40,6 +40,8 @@ const PAGES = {
     <p class="warn">Most social and workforce numbers are from 2011 and are 15 years old. GDP is official at state level (mostly 2023-24); below the state it is modelled. Power plants come from the WRI database (about 2019-21), before India's recent solar boom. Mines and defence sites are not mapped.</p>
     <h3>Credit</h3>
     <p>Inspired by Andrej Karpathy's <a href="https://karpathy.ai/usaciv/" target="_blank" rel="noopener">usaciv</a>, which does the same for the United States. This India version is an independent reimplementation with its own code, data pipeline and drawn art.</p>
+    <h3>Open source</h3>
+    <p>The code and data pipeline are on <a href="https://github.com/akhilchandail1/india-civ" target="_blank" rel="noopener">GitHub</a>. The code is MIT licensed; the data keeps each source's own terms.</p>
     <h3>Controls</h3><p>Drag or WASD to pan · scroll, +/− or double-click to zoom · click a city or state · / to search · L to cycle lenses · R toggles resources · ? for all shortcuts · Esc closes.</p>`],
   yields: ['Yields', (A) => `<h2>Yields</h2><p>Civilization's yields, translated into Indian data. National values appear in the top bar; states, districts and cities have their own.</p>
     <table><tr><th>Yield</th><th>India</th><th>Meaning</th></tr>${YIELDS.map((y) => `<tr><td>${y.ic} ${y.label}</td><td>${y.get(A.D.nation)}</td><td>${y.tip(A.D.nation)}</td></tr>`).join('')}</table>
